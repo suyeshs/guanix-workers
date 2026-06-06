@@ -1,0 +1,17 @@
+{
+  "name": "handsfree-tail-consumer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Tail Worker — captures exceptions/error logs from producer workers and serves an error dashboard",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "typescript": "^5.5.0",
+    "wrangler": "^4.0.0"
+  }
+}

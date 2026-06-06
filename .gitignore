@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output / caches
+dist/
+.wrangler/
+.next/
+.open-next/
+.turbo/
+.vercel/
+coverage/
+
+# Secrets — set via `wrangler secret put` (never commit)
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# OS / misc
+.DS_Store
+*.log
+
+# TS incremental build info
+*.tsbuildinfo

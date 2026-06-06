@@ -1,0 +1,21 @@
+name = "handsfree-tail-consumer"
+main = "src/index.ts"
+compatibility_date = "2025-06-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[observability]
+enabled = true
+
+[vars]
+ENVIRONMENT = "production"
+
+# Stores failing traces (exceptions + error/warn logs) streamed from producers.
+# Create once with:  wrangler r2 bucket create handsfree-tail-logs
+[[r2_buckets]]
+binding = "TAIL_ERRORS"
+bucket_name = "handsfree-tail-logs"
+
+# Optional secrets (set with `wrangler secret put <NAME>`):
+#   DASHBOARD_TOKEN    gate the dashboard/API behind ?token=... or Bearer auth
+#   SLACK_WEBHOOK_URL  post an alert to Slack on each error batch

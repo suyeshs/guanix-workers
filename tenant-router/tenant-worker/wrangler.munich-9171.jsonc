@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tenant-munich-9171",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-12-18",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "TABLE_SESSION_SECRET": "__SET_VIA_wrangler_secret_put_TABLE_SESSION_SECRET__"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "df70c80c-85a6-42e1-bef5-1d880cc009d9",
+      "database_name": "munich-9171_db"
+    },
+    {
+      "binding": "TENANTS_DB",
+      "database_id": "b2b7e8a8-c297-4176-be12-106f9471090c",
+      "database_name": "handsfree-tenants"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "TENANT_METADATA",
+      "id": "a9644721cac748608d3b15bf2095436b"
+    }
+  ]
+}
